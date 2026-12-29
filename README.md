@@ -1,138 +1,58 @@
-<p align="center">
-  <img src="portrait.svg" width="460" alt="ASCII portrait of Rasty Cannu Espartero, drawn one row at a time." />
+<p>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/year-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.webp"><img src="assets/year-light.webp" width="100%" alt="Rasty Espartero, on a model of 2026 with one block for every day, taller on busier days."></picture>
+<br>
+<sub>2026, one block per day. Taller blocks are busier days.</sub>
 </p>
 
-<h1 align="center">Rasty Cannu Espartero</h1>
+# I build AI that does the work, and the cloud it runs on.
 
-<p align="center">
-  <samp>Backend &middot; DevOps &middot; AI integration &middot; Automation</samp><br />
-  <samp>Makati City, Philippines &middot; UTC+8</samp>
+Solutions architect for AI and cloud. I start with how your team works today, design the system that replaces the shared drives and retyped Word templates, choose the cloud services it needs, and stay until it runs in production.
+
+<p>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/system-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.webp"><img src="assets/system-light.webp" width="100%" alt="A model of a system: requests travel from the app, through the API and the AI, into the data. All of it stands on the cloud."></picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rastyespartero">LinkedIn</a> &middot;
-  <a href="https://www.reallife.ph">reallife.ph</a> &middot;
-  <a href="mailto:rcannuespartero@gmail.com">rcannuespartero@gmail.com</a>
+Open to solutions architect and AI engineering roles, and to teams that have outgrown their spreadsheets.
+
+<p>
+<a href="mailto:rcannuespartero@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email me"></picture></a>
+<a href="https://rastyfullstaxx.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/rastyespartero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="https://www.reallife.ph"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-reallife-dark.svg"><img src="assets/link-reallife-light.svg" alt="Real LIFE Foundation"></picture></a>
 </p>
 
-<br />
+<br>
 
-<p align="center">
-  <img src="h-about.svg" width="760" alt="about" />
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="Current streak in days, beside the longest streak or the best week."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/totals-dark.svg"><img src="assets/totals-light.svg" alt="Contributions in the last year and all time."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/month-dark.svg"><img src="assets/month-light.svg" alt="Contributions per day over the last 30 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Most used languages in my public repositories."></picture>
+<br>
+<sub>Redrawn every night from GitHub's own count.</sub>
 </p>
 
-<p align="center">
-I build software end to end: APIs, data models, clients, and the pipelines that ship them. Most of my professional work sits under NDA and cannot be shown here, and it has centred on AI training and integration, DevOps, backend services, and automation: preparing and evaluating training data, taking models from evaluation into production, building and maintaining delivery pipelines, and removing the manual steps between a commit and a running system. I work most often where backend meets infrastructure, and I care about what makes a service predictable, observable, and cheap to run once it is live.<!-- The repositories below are personal projects, built in the open. -->
+<br>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-ai-dark.svg"><img src="assets/stack-ai-light.svg" alt="AI: Claude API, LangGraph, PyTorch, Transformers, scikit-learn, Qdrant."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-cloud-dark.svg"><img src="assets/stack-cloud-light.svg" alt="Cloud: Google Cloud, Docker, GitHub Actions, Linux, AWS, Vercel."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backend-dark.svg"><img src="assets/stack-backend-light.svg" alt="Backend: Node.js, Laravel, FastAPI, Hono, Express, Prisma."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img src="assets/stack-data-light.svg" alt="Data: PostgreSQL, MySQL, SQLite, MongoDB, Redis, NumPy."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-frontend-dark.svg"><img src="assets/stack-frontend-light.svg" alt="Frontend: React, Next.js, Svelte, Vue, Tailwind CSS, Vite."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-languages-dark.svg"><img src="assets/stack-languages-light.svg" alt="Code: TypeScript, Python, JavaScript, PHP, C# and .NET, Java."></picture>
 </p>
 
-<p align="center">
-  <samp>Currently sharpening: CI/CD reproducibility &middot; backend performance &middot; cloud-native patterns</samp><br />
-  <samp>Reading into next: GitOps &middot; event-driven systems &middot; smaller, faster inference</samp>
-</p>
+<details>
+<summary>Everything else I work with</summary>
+<br>
 
-<br />
+**AI and documents** TensorFlow, NLTK, SciPy, Jupyter, pdfplumber, PyMuPDF, Pillow<br>
+**Cloud and delivery** Azure, Kubernetes, Terraform, nginx<br>
+**Backend and data** Spring, Uvicorn, Zod, Pydantic, REST, GraphQL, ExcelJS, pandas<br>
+**Interface** Bootstrap, Blade, ECharts, Recharts, D3, Three.js, pdfmake, docxtemplater<br>
+**Desktop and media** Electron, Tauri, Unity, WPF, ffmpeg<br>
+**Languages** C, C++, SQL, Bash, PowerShell, R, HTML, CSS<br>
+**Testing and tools** Playwright, Vitest, Testing Library, pytest, Git, GitLab, Figma, Postman
 
-<p align="center">
-  <img src="h-stats.svg" width="760" alt="stats" />
-</p>
-
-<p align="center">
-  <img src="stats.svg" width="760" alt="Contributions in the last year, with active days, best week, and a weekly sparkline." />
-</p>
-
-<p align="center">
-  <img src="streak.svg" width="760" alt="Current and longest contribution streaks, with date ranges." />
-</p>
-
-<p align="center">
-  <img src="langs.svg" width="760" alt="Top languages, ranked by bytes written and by number of repositories." />
-</p>
-
-<p align="center">
-  <img src="year.svg" width="760" alt="The last year of contributions, one character per day." />
-</p>
-
-<!-- PROJECTS -- hidden for now. Delete these two comment markers to
-     restore, and the matching one in the about paragraph above.
-
-<br />
-
-<p align="center">
-  <img src="h-projects.svg" width="760" alt="projects" />
-</p>
-
-<p align="center">
-  <samp>These are personal projects, built in the open. My professional work is under NDA.</samp>
-</p>
-
-<p align="center">
-  <a href="https://github.com/RastyFullStaxx/fnb-lis"><b>fnb-lis</b></a><br />
-  <samp>TypeScript monorepo &middot; Hono &middot; Prisma &middot; SQLite &middot; Vite &middot; Electron</samp><br />
-  One product across three surfaces: an API server, a web client, and a desktop client sharing a single core package. Reporting exports to Excel and PDF.
-</p>
-
-<p align="center">
-  <a href="https://github.com/RastyFullStaxx/CureRays-CRMS"><b>CureRays CRMS</b></a><br />
-  <samp>Next.js &middot; Prisma &middot; Playwright &middot; Tailwind &middot; ECharts</samp><br />
-  Operational data and protected health information kept in separate Prisma schemas rather than one, with end to end tests over the flows that matter.
-</p>
-
-<p align="center">
-  <a href="https://github.com/RastyFullStaxx/IntelliForm"><b>IntelliForm</b></a><br />
-  <samp>FastAPI &middot; PyTorch &middot; Transformers &middot; pdfplumber &middot; scikit-learn</samp><br />
-  A document understanding pipeline with an evaluation suite that tracks ROUGE and annotation quality rather than a single accuracy number.
-</p>
-
-<p align="center">
-  <a href="https://github.com/RastyFullStaxx/AgilaEye"><b>AgilaEye</b></a><br />
-  <samp>Svelte &middot; Tauri &middot; Python sidecar &middot; ffmpeg &middot; Vitest</samp><br />
-  A desktop shell talking to a local detector, so video never leaves the machine it was recorded on.
-</p>
-
-<p align="center">
-  <a href="https://github.com/RastyFullStaxx/digiphoto-booth-system"><b>DigiPhoto Booth</b></a><br />
-  <samp>C# &middot; .NET</samp><br />
-  Split into Booth, Cloud, and Contracts projects so the device build and the service build share types but not concerns.
-</p>
-
-<p align="center">
-  <a href="https://github.com/RastyFullStaxx/CompilerDesign"><b>CompilerDesign</b></a><br />
-  <samp>C</samp><br />
-  A compiler front to back, and the project that taught me most about what an abstraction actually costs at runtime.
-</p>
-
-<p align="center">
-  <samp><a href="https://github.com/RastyFullStaxx?tab=repositories">All public repositories &rarr;</a></samp>
-</p>
--->
-
-<br />
-
-<p align="center">
-  <img src="h-stack.svg" width="760" alt="stack" />
-</p>
-
-<p align="center">
-  <img src="stack.svg" width="760" alt="Tech stack across languages, backend and API, data, frontend, machine learning, apps and desktop, visualisation, devops and cloud, testing, and tools." />
-</p>
-
-<br />
-
-<p align="center">
-  <img src="h-work.svg" width="760" alt="work" />
-</p>
-
-<p align="center">
-Open to backend, DevOps, and AI integration roles, and to collaboration on work where reliability matters more than novelty. Happy to talk through the NDA work in general terms. Email is the fastest way to reach me.
-</p>
-
-<p align="center">
-  <a href="mailto:rcannuespartero@gmail.com">rcannuespartero@gmail.com</a> &middot;
-  <a href="https://www.linkedin.com/in/rastyespartero">LinkedIn</a>
-</p>
-
-<br />
-
-<p align="center">
-  <samp>This page draws itself. Every graphic above is generated by this repository and refreshed nightly.</samp>
-</p>
+</details>

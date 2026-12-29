@@ -15,6 +15,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # generate_stats.py can leave this job's own commits out, and reads them all to do it.
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -33,7 +36,7 @@ jobs:
 
       - name: commit if changed
         run: |
-          FILES="stats.svg streak.svg langs.svg year.svg"
+          FILES="assets/streak-*.svg assets/totals-*.svg assets/month-*.svg assets/languages-*.svg"
           if [ -z "$(git status --porcelain -- $FILES)" ]; then
             echo "no change"
             exit 0
@@ -45,5 +48,6 @@ jobs:
           git config user.name  "Rasty Espartero"
           git config user.email "133841842+RastyFullStaxx@users.noreply.github.com"
           git add -- $FILES
+          # generate_stats.py finds these commits by this exact subject.
           git commit -m "stats: refresh"
           git push

@@ -5,9 +5,12 @@
 *.py  text eol=lf
 *.yml text eol=lf
 *.md  text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
 
 # Binary. Never touch these.
 *.woff2 binary
 *.ttf   binary
 *.jpg   binary
 *.png   binary
+*.webp  binary

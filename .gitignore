@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+# working files of render_year.py and render_system.py
+frames/
+days.json
