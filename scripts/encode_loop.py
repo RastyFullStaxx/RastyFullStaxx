@@ -38,6 +38,11 @@ def mix(a: Image.Image, b: Image.Image, t: float) -> Image.Image:
     return Image.fromarray(np.dstack([rgb, wx + wy]).round().clip(0, 255).astype(np.uint8))
 
 
+# Between full frames the encoder skips tiles that barely changed, and a slow fade
+# drifts into visible blocks. The cube's glow needs a full frame every few.
+FULL_FRAMES = {("system", "dark"): (92, 2, 4)}     # quality, kmin, kmax
+
+
 def main(frames: str, name: str, *themes: str) -> None:
     fade = edge_fade(*SIZE)
     for theme in themes or ("light", "dark"):
@@ -46,8 +51,9 @@ def main(frames: str, name: str, *themes: str) -> None:
         # then equally soft; keeping the rendered ones as they are would make it flicker.
         ims = [mix(a, b, t) for a, b in zip(keys, keys[1:] + keys[:1]) for t in (0.25, 0.75)]
         out = OUT / f"{name}-{theme}.webp"
+        quality, kmin, kmax = FULL_FRAMES.get((name, theme), (QUALITY[theme], 24, 48))
         ims[0].save(out, save_all=True, append_images=ims[1:], duration=FRAME_MS, loop=0,
-                    quality=QUALITY[theme], alpha_quality=80, method=4, kmin=24, kmax=48)
+                    quality=quality, alpha_quality=80, method=4, kmin=kmin, kmax=kmax)
         print(f"  {out.name:<18} {len(ims)} frames  {out.stat().st_size / 1048576:.2f} MB")
         if theme == "light":                  # for visitors who ask for less motion
             keys[len(keys) // 6].save(OUT / f"{name}-still.webp", quality=82)
